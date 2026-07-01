@@ -1,1 +1,113 @@
+# HINGLISH NLP TRANSLATOR & NER ENGINE — SETUP GUIDE
+
+Follow the steps below to run the project successfully.
+
+---
+
+1. Check Python Version
+
+---
+
+Make sure Python 3.9 or above is installed.
+
+Command:
+python --version
+
+---
+
+2. Create Virtual Environment
+
+---
+
+Windows:
+python -m venv .venv
+.venv\Scripts\activate
+
+macOS/Linux:
+python3 -m venv .venv
+source .venv/bin/activate
+
+---
+
+3. Install Required Dependencies
+
+---
+
+Install all dependencies from requirements.txt:
+
+pip install -r requirements.txt
+
+---
+
+4. Run the Application
+
+---
+
+Start the Flask server:
+
+python app.py
+
+---
+
+5. Open in Browser
+
+---
+
+After the server starts, open:
+
+http://localhost:5000
+
+---
+
+## HOW TO USE
+
+1. Enter Hinglish text in the input box.
+
+Example:
+Mera naam Rahul hai aur main Delhi me rehta hoon.
+
+2. Click the Process button.
+
+3. The system will:
+
+   * Translate Hinglish into English
+   * Detect Named Entities
+   * Highlight PERSON, ORG, GPE, and DATE entities
+
+---
+
+## IMPORTANT NOTES
+
+• Internet may be required during first launch
+for downloading the spaCy model.
+
+• If spaCy model download fails due to
+network restrictions, the application
+automatically switches to the fallback
+regex-based NLP engine.
+
+• Recommended Python Version: 3.9+
+
+• Supported Browsers:
+
+* Google Chrome
+* Microsoft Edge
+* Firefox
+
+---
+
+## TECH STACK
+
+Backend:
+
+* Python
+* Flask
+* spaCy
+* googletrans
+
+Frontend:
+
+* HTML
+* CSS
+* JavaScript
 
